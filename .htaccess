@@ -1,0 +1,15 @@
+# Turn on the rewrite engine
+RewriteEngine on
+
+# Exclude specific file types (e.g., CSS) from rewrite
+RewriteCond %{REQUEST_URI} !\.(css|js|png|jpg|gif|woff|ttf|woff2|dll|txt|exe|zip)$
+
+# If the request doesn't end in .php (Case insensitive) continue processing rules
+RewriteCond %{REQUEST_URI} !\.php$ [NC]
+
+# If the request doesn't end in a slash continue processing the rules
+RewriteCond %{REQUEST_URI} [^/]*$
+
+# Rewrite the request with a .php extension. L means this is the 'Last' rule
+RewriteRule ^(.*)$ $1.php [L]
+# If the request is not already for home.php

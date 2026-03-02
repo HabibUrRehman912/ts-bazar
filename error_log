@@ -1,0 +1,754 @@
+[29-Dec-2023 16:16:40 UTC] PHP Warning:  Undefined array key "main_admin" in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[29-Dec-2023 16:16:40 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[29-Dec-2023 16:16:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+            where id = 1' at line 2 in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:176
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(176): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 176
+[29-Dec-2023 16:16:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'DEMOTEST' for key 'user_id' in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:98
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(98): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 98
+[29-Dec-2023 16:16:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'DEMOTEST' for key 'user_id' in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:98
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(98): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 98
+[29-Dec-2023 16:17:05 UTC] PHP Warning:  Undefined array key "main_admin" in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[29-Dec-2023 16:17:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[29-Dec-2023 16:17:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+            where id = 1' at line 2 in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:176
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(176): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 176
+[29-Dec-2023 18:01:09 UTC] PHP Warning:  Undefined array key "main_admin" in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[29-Dec-2023 18:01:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[29-Dec-2023 18:01:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+            where id = 1' at line 2 in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:176
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(176): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 176
+[30-Dec-2023 06:40:41 UTC] PHP Warning:  Undefined array key "main_admin" in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[30-Dec-2023 06:40:41 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[30-Dec-2023 06:40:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+            where id = 1' at line 2 in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:176
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(176): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 176
+[30-Dec-2023 06:44:46 UTC] PHP Warning:  Undefined array key "main_admin" in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[30-Dec-2023 06:44:46 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 171
+[30-Dec-2023 06:44:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+            where id = 1' at line 2 in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:176
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(176): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 176
+[02-Jan-2024 16:43:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'master_admin' for key 'price_name' in /home/a884zpntftea/public_html/Askdisha.xyz/set_price.php:12
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/set_price.php(12): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/set_price.php on line 12
+[05-Jan-2024 18:39:13 UTC] PHP Warning:  Undefined variable $sql in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 93
+[05-Jan-2024 18:39:13 UTC] PHP Fatal error:  Uncaught ValueError: mysqli::query(): Argument #1 ($query) cannot be empty in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:93
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(93): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 93
+[05-Jan-2024 18:41:47 UTC] PHP Warning:  Undefined variable $sql in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 93
+[05-Jan-2024 18:41:47 UTC] PHP Fatal error:  Uncaught ValueError: mysqli::query(): Argument #1 ($query) cannot be empty in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:93
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(93): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 93
+[05-Jan-2024 18:41:55 UTC] PHP Warning:  Undefined variable $sql in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 93
+[05-Jan-2024 18:41:55 UTC] PHP Fatal error:  Uncaught ValueError: mysqli::query(): Argument #1 ($query) cannot be empty in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php:93
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php(93): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/add_id.php on line 93
+[06-Jan-2024 09:20:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/a884zpntftea/public_html/Askdisha.xyz/config.php:16
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/config.php(16): mysqli->__construct()
+#1 /home/a884zpntftea/public_html/Askdisha.xyz/header.php(1): include('/home/a884zpntf...')
+#2 /home/a884zpntftea/public_html/Askdisha.xyz/home.php(1): include('/home/a884zpntf...')
+#3 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/config.php on line 16
+[06-Jan-2024 09:20:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/a884zpntftea/public_html/Askdisha.xyz/config.php:16
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/config.php(16): mysqli->__construct()
+#1 /home/a884zpntftea/public_html/Askdisha.xyz/header.php(1): include('/home/a884zpntf...')
+#2 /home/a884zpntftea/public_html/Askdisha.xyz/home.php(1): include('/home/a884zpntf...')
+#3 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/config.php on line 16
+[06-Jan-2024 09:20:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/a884zpntftea/public_html/Askdisha.xyz/config.php:16
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/config.php(16): mysqli->__construct()
+#1 /home/a884zpntftea/public_html/Askdisha.xyz/header.php(1): include('/home/a884zpntf...')
+#2 /home/a884zpntftea/public_html/Askdisha.xyz/home.php(1): include('/home/a884zpntf...')
+#3 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/config.php on line 16
+[06-Jan-2024 09:26:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'i9709148_l2lu1'@'localhost' (using password: NO) in /home/a884zpntftea/public_html/Askdisha.xyz/config.php:16
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/config.php(16): mysqli->__construct()
+#1 /home/a884zpntftea/public_html/Askdisha.xyz/header.php(1): include('/home/a884zpntf...')
+#2 /home/a884zpntftea/public_html/Askdisha.xyz/home.php(1): include('/home/a884zpntf...')
+#3 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/config.php on line 16
+[06-Jan-2024 09:26:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'i9709148_l2lu1'@'localhost' (using password: NO) in /home/a884zpntftea/public_html/Askdisha.xyz/config.php:16
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/config.php(16): mysqli->__construct()
+#1 /home/a884zpntftea/public_html/Askdisha.xyz/header.php(1): include('/home/a884zpntf...')
+#2 /home/a884zpntftea/public_html/Askdisha.xyz/home.php(1): include('/home/a884zpntf...')
+#3 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/config.php on line 16
+[07-Jan-2024 06:28:31 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/news.php:110
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/news.php(110): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/news.php on line 110
+[07-Jan-2024 06:28:46 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/news.php:110
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/news.php(110): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/news.php on line 110
+[07-Jan-2024 06:30:06 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/news.php:110
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/news.php(110): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/news.php on line 110
+[07-Jan-2024 06:30:16 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/news.php:110
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/news.php(110): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/news.php on line 110
+[07-Jan-2024 06:31:27 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/news.php:110
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/news.php(110): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/news.php on line 110
+[07-Jan-2024 06:31:52 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/news.php:110
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/news.php(110): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/news.php on line 110
+[09-Jan-2024 03:59:43 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/news.php:110
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/news.php(110): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/news.php on line 110
+[09-Jan-2024 04:00:04 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/news.php:110
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/news.php(110): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/news.php on line 110
+[13-Jan-2024 05:41:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:41:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:41:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:41:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:43:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:43:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:43:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:43:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:44:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:44:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:44:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:44:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:48:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:48:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:48:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:48:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:49:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 05:59:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: SELECT command denied to user 'i9709148_l2lu1'@'localhost' for table `u857656354_sayeddd`.`details` in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:39
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(39): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 39
+[13-Jan-2024 06:00:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: SELECT command denied to user 'i9709148_l2lu1'@'localhost' for table `u857656354_sayeddd`.`details` in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:39
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(39): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 39
+[13-Jan-2024 06:00:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: SELECT command denied to user 'i9709148_l2lu1'@'localhost' for table `u857656354_sayeddd`.`details` in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:39
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(39): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 39
+[13-Jan-2024 06:00:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: SELECT command denied to user 'i9709148_l2lu1'@'localhost' for table `u857656354_sayeddd`.`details` in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:39
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(39): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 39
+[13-Jan-2024 06:01:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: SELECT command denied to user 'i9709148_l2lu1'@'localhost' for table `u857656354_sayeddd`.`details` in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:39
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(39): mysqli->prepare()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 39
+[13-Jan-2024 06:08:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 8
+[13-Jan-2024 06:16:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 54
+[13-Jan-2024 06:16:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 54
+[13-Jan-2024 06:16:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 54
+[13-Jan-2024 06:16:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 54
+[13-Jan-2024 06:16:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 54
+[13-Jan-2024 07:13:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[3D000]: Invalid catalog name: 1046 No database selected in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:7
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(7): PDOStatement->execute()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 7
+[13-Jan-2024 07:15:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[3D000]: Invalid catalog name: 1046 No database selected in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:7
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(7): PDOStatement->execute()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 7
+[13-Jan-2024 07:17:48 UTC] PHP Parse error:  Unmatched '}' in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 78
+[13-Jan-2024 07:22:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[3D000]: Invalid catalog name: 1046 No database selected in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:7
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(7): PDOStatement->execute()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 7
+[13-Jan-2024 07:24:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[3D000]: Invalid catalog name: 1046 No database selected in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:7
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(7): PDOStatement->execute()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 7
+[13-Jan-2024 07:25:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[3D000]: Invalid catalog name: 1046 No database selected in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:10
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(10): PDOStatement->execute()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 10
+[13-Jan-2024 07:28:40 UTC] PHP Parse error:  syntax error, unexpected token "," in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 24
+[13-Jan-2024 07:28:51 UTC] PHP Parse error:  syntax error, unexpected token "," in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 24
+[13-Jan-2024 07:28:56 UTC] PHP Parse error:  syntax error, unexpected token "," in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 24
+[13-Jan-2024 08:02:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[3D000]: Invalid catalog name: 1046 No database selected in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:9
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(9): PDOStatement->execute()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 9
+[13-Jan-2024 08:02:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[3D000]: Invalid catalog name: 1046 No database selected in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:9
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(9): PDOStatement->execute()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 9
+[13-Jan-2024 18:20:39 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:138
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(138): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 138
+[13-Jan-2024 18:25:08 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:138
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(138): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 138
+[14-Jan-2024 04:50:55 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:138
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(138): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 138
+[14-Jan-2024 05:32:24 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:138
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(138): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 138
+[14-Jan-2024 05:48:24 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:138
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(138): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 138
+[14-Jan-2024 09:39:37 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:138
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(138): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 138
+[15-Jan-2024 04:50:39 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 09:37:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 09:41:14 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 11:03:47 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[16-Jan-2024 11:04:10 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 11:09:16 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 11:10:38 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 11:24:14 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 11:33:12 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[16-Jan-2024 11:33:35 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 12:47:13 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[16-Jan-2024 13:02:59 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 04:35:18 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 04:35:39 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 04:35:43 UTC] PHP Warning:  Undefined array key "macAddress" in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 74
+[17-Jan-2024 04:35:55 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 04:36:00 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 04:36:04 UTC] PHP Warning:  Undefined array key "userName" in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 6
+[17-Jan-2024 04:36:04 UTC] PHP Warning:  Undefined variable $activatefor in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 16
+[17-Jan-2024 04:36:04 UTC] PHP Warning:  Undefined array key "userName" in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 36
+[17-Jan-2024 04:36:09 UTC] PHP Warning:  Undefined array key "userName" in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 6
+[17-Jan-2024 04:36:09 UTC] PHP Warning:  Undefined variable $activatefor in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 16
+[17-Jan-2024 04:36:09 UTC] PHP Warning:  Undefined array key "userName" in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 36
+[17-Jan-2024 05:06:44 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 05:07:09 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[17-Jan-2024 05:07:27 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 05:08:15 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 05:18:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 06:51:20 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:15:15 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:18:36 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:19:55 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:24:04 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:25:01 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:25:31 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:38:45 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:40:15 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:40:57 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:42:16 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:44:38 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:45:44 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:47:47 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:49:11 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:49:56 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[17-Jan-2024 19:55:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 04:41:37 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 05:02:41 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 05:07:45 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 05:09:45 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 05:15:39 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 06:13:42 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 06:59:53 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 09:05:47 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 09:06:47 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:04:27 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[18-Jan-2024 18:04:30 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:08:03 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:10:49 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[18-Jan-2024 18:11:08 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:16:27 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:22:10 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:26:45 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:41:42 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:43:57 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[18-Jan-2024 18:44:19 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:44:59 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[18-Jan-2024 18:47:59 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:48:41 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:50:50 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 18:55:29 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 19:02:54 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 19:06:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[18-Jan-2024 19:14:18 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 05:48:47 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 05:57:09 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 06:02:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 06:14:54 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 06:49:08 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 06:50:53 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 06:56:14 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[19-Jan-2024 06:56:18 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 07:04:51 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 07:47:30 UTC] PHP Warning:  Undefined variable $activatefor in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 16
+[19-Jan-2024 07:47:57 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 07:48:22 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 07:48:58 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 07:50:18 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[19-Jan-2024 07:50:44 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 07:52:29 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 07:54:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 09:09:58 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 09:22:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 09:53:29 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 11:21:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 11:24:44 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[19-Jan-2024 11:24:55 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 11:25:40 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 11:30:26 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 11:33:10 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 11:39:29 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 11:41:12 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 11:45:28 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 12:20:38 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 13:17:54 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 13:18:17 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 13:36:24 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 14:09:37 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 14:09:39 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[19-Jan-2024 14:10:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[20-Jan-2024 05:48:16 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 04:02:44 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 05:24:41 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 05:58:17 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 06:04:11 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 06:17:52 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 06:30:57 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 06:35:06 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 10:03:18 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 10:06:36 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 10:13:29 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 10:23:56 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 10:29:12 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 10:38:08 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 10:52:32 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 11:02:05 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[21-Jan-2024 12:21:25 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 04:53:28 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 04:59:22 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 05:00:47 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 05:02:11 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 05:02:52 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 05:04:27 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 05:08:03 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 05:14:58 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 06:06:02 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[22-Jan-2024 06:06:22 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 06:08:25 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[22-Jan-2024 06:08:35 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 115
+[22-Jan-2024 06:11:52 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[22-Jan-2024 06:12:02 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:12:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:12:02 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[22-Jan-2024 06:12:54 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:12:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:12:54 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[22-Jan-2024 06:14:20 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:20 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:20 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:14:20 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:20 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:20 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:14:21 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:21 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:14:21 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:21 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:14:31 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:31 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:14:31 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:31 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:14:32 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:32 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:32 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:14:32 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:32 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:14:32 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:14:59 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[22-Jan-2024 06:15:21 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:21 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:15:22 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:22 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:15:22 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:22 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:15:22 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:22 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:15:54 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:54 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:15:54 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:54 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:15:54 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:54 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:15:54 UTC] PHP Warning:  Undefined variable $row in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 95
+[22-Jan-2024 06:15:54 UTC] PHP Fatal error:  Uncaught TypeError: strtotime(): Argument #1 ($datetime) must be of type string, DateTime given in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php:96
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/license3.php(96): strtotime()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 96
+[22-Jan-2024 06:17:13 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[22-Jan-2024 06:17:58 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[22-Jan-2024 06:18:15 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 08:19:47 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 08:40:15 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 09:31:25 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 09:47:55 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 09:50:47 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 09:54:12 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 10:00:24 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 10:25:59 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 10:39:21 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 10:46:33 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[23-Jan-2024 11:00:40 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 05:11:26 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 05:14:00 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 05:15:41 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 05:17:50 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 05:19:17 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 05:42:50 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 05:48:51 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 06:04:10 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 14:03:35 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 14:03:41 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[24-Jan-2024 14:04:11 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 14:54:09 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 15:22:20 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[24-Jan-2024 15:24:56 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 04:49:11 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 04:57:09 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 05:02:36 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 05:04:36 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 05:41:35 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 06:17:40 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 06:34:32 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 06:37:26 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 06:53:10 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[25-Jan-2024 06:53:13 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 07:09:30 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 07:25:04 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 10:24:32 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 12:56:04 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 12:57:17 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 13:01:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 16:53:15 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[25-Jan-2024 18:23:39 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 18:52:08 UTC] PHP Warning:  Undefined variable $activatefor in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 16
+[25-Jan-2024 18:52:51 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 18:53:27 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 18:53:43 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 19:12:53 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 19:18:27 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 19:25:54 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 19:27:51 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[25-Jan-2024 20:09:16 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[26-Jan-2024 10:18:36 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 10:02:05 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 10:04:20 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 10:38:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 10:47:30 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 10:54:59 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 11:32:03 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 11:36:12 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 11:41:27 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 11:44:13 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 11:48:24 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 11:50:59 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 12:27:03 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 12:30:50 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[27-Jan-2024 12:41:48 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[28-Jan-2024 05:30:28 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[28-Jan-2024 06:38:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[28-Jan-2024 06:46:04 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[28-Jan-2024 11:16:37 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php:140
+Stack trace:
+#0 /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php(140): mysqli->query()
+#1 {main}
+  thrown in /home/a884zpntftea/public_html/Askdisha.xyz/status_update.php on line 140
+[28-Jan-2024 11:16:44 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[28-Jan-2024 11:21:07 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[28-Jan-2024 11:30:13 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[28-Jan-2024 11:53:23 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[28-Jan-2024 12:21:15 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[29-Jan-2024 04:47:26 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[29-Jan-2024 04:51:22 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[29-Jan-2024 06:39:57 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[29-Jan-2024 06:53:32 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[29-Jan-2024 07:30:39 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[29-Jan-2024 11:15:08 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
+[29-Jan-2024 11:27:27 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home/a884zpntftea/public_html/Askdisha.xyz/license3.php on line 119
