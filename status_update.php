@@ -5,60 +5,71 @@
 <?php
 // Check if the p_id parameter exists in the URL
 if(isset($_GET['p_id'])) {
-    // Sanitize and retrieve the p_id from the URL
-    $p_id = filter_var($_GET['p_id'], FILTER_SANITIZE_NUMBER_INT);
+    $p_id = (int)filter_var($_GET['p_id'], FILTER_SANITIZE_NUMBER_INT);
+    $sessionUserId = (int)($_SESSION['user_id'] ?? 0);
 
-    // Update the status in the database based on p_id
-    // $status = 'updated_status'; // Replace 'updated_status' with the new status value
-    
-    // Start a transaction
+    if ($p_id <= 0 || $sessionUserId <= 0) {
+        echo "Invalid request";
+        exit;
+    }
+
     $conn->begin_transaction();
 
-    // Update the status in the payment_history table
-    
-    $sqlUpdateStatus = "UPDATE payment_history SET status = 'received', receive_date = now() WHERE id = $p_id";
-    $updateStatusResult = $conn->query($sqlUpdateStatus);
-    if ($updateStatusResult) {
-        // Successfully updated the status, now update wallet_balance in users table
-        $sqlSelectPayment = "SELECT sender_id, amount_paid FROM payment_history WHERE id = $p_id";
-        $paymentResult = $conn->query($sqlSelectPayment);
+    try {
+        $stmt = $conn->prepare("SELECT sender_id, receiver_id, amount_paid, status FROM payment_history WHERE id = ? FOR UPDATE");
+        $stmt->bind_param("i", $p_id);
+        $stmt->execute();
+        $result = $stmt->get_result();
 
-        if ($paymentResult->num_rows > 0) {
-            $row = $paymentResult->fetch_assoc();
-            $sender_id = $row['sender_id'];
-            $amount_paid = $row['amount_paid'];
-
-            // Update wallet_balance in users table
-            $sqlUpdateWallet = "UPDATE users 
-              SET wallet_balance = wallet_balance - $amount_paid, 
-                  updated_at = NOW() 
-              WHERE id = $sender_id";
-
-            // $sqlUpdateWallet = "UPDATE users SET wallet_balance = wallet_balance - $amount_paid WHERE id = $sender_id";
-            $updateWalletResult = $conn->query($sqlUpdateWallet);
-            include("sister.php");
-            $superquery ="SELECT wallet_balance FROM `users` WHERE id = ".$_SESSION['user_id'];
-            $_SESSION['wallet_balance'] =  getString($conn,$superquery,"wallet_balance");
-            if ($updateWalletResult) {
-                // Commit the transaction
-                $conn->commit();
-                echo "<script>alert('Status updated successfully and wallet balance updated');</script>";
-                header("location: payment_history");
-            } else {
-                // Rollback the transaction if wallet balance update failed
-                $conn->rollback();
-                echo "Error updating wallet balance: " . $conn->error;
-            }
-        } else {
-            echo "No payment details found for the provided ID";
+        if ($result->num_rows === 0) {
+            throw new Exception("No payment details found for the provided ID");
         }
-    } else {
-        echo "Error updating status: " . $conn->error;
+
+        $row = $result->fetch_assoc();
+        $stmt->close();
+
+        $sender_id = (int)$row['sender_id'];
+        $receiver_id = (int)$row['receiver_id'];
+        $amount_paid = (float)$row['amount_paid'];
+        $status = strtolower((string)$row['status']);
+
+        if ($receiver_id !== $sessionUserId) {
+            throw new Exception("You are not authorized to approve this payment.");
+        }
+
+        if ($status !== 'pending') {
+            throw new Exception("This payment is already processed.");
+        }
+
+        $stmt = $conn->prepare("UPDATE payment_history SET status = 'received', receive_date = NOW() WHERE id = ?");
+        $stmt->bind_param("i", $p_id);
+        if (!$stmt->execute()) {
+            throw new Exception("Error updating status: " . $conn->error);
+        }
+        $stmt->close();
+
+        $stmt = $conn->prepare("UPDATE users SET wallet_balance = wallet_balance - ?, updated_at = NOW() WHERE id = ?");
+        $stmt->bind_param("di", $amount_paid, $sender_id);
+        if (!$stmt->execute()) {
+            throw new Exception("Error updating wallet balance: " . $conn->error);
+        }
+        $stmt->close();
+
+        include("sister.php");
+        $superquery = "SELECT wallet_balance FROM `users` WHERE id = " . $sessionUserId;
+        $_SESSION['wallet_balance'] = getString($conn, $superquery, "wallet_balance");
+
+        $conn->commit();
+        echo "<script>alert('Status updated successfully and wallet balance updated');</script>";
+        header("location: payment_history");
+
+    } catch (Throwable $e) {
+        $conn->rollback();
+        echo htmlspecialchars($e->getMessage(), ENT_QUOTES);
     }
-    // Close connection
+
     $conn->close();
 } else {
-    // Handle cases where the p_id parameter is not present in the URL
     echo "Invalid request";
 }
 

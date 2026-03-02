@@ -16,17 +16,47 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     $sender = (int)$_SESSION['user_id'];
 
-    // receiver = created_by of sender
-    $stmt = $conn->prepare("SELECT created_by FROM users WHERE id = ?");
-    $stmt->bind_param("i", $sender);
+    // receiver = top operator (main_admin) so payment goes directly upward
+    $receiver = 0;
+
+    $stmt = $conn->prepare("SELECT id FROM users WHERE role = 'main_admin' ORDER BY id ASC LIMIT 1");
     $stmt->execute();
     $stmt->bind_result($receiver);
-    if (!$stmt->fetch()) {
-        $stmt->close();
+    $stmt->fetch();
+    $stmt->close();
+
+    // Fallback: highest parent in hierarchy for current sender
+    if ((int)$receiver <= 0) {
+        $currentUser = $sender;
+        $loopGuard = 0;
+
+        while ($loopGuard < 20) {
+            $loopGuard++;
+            $stmt = $conn->prepare("SELECT created_by FROM users WHERE id = ? LIMIT 1");
+            $stmt->bind_param("i", $currentUser);
+            $stmt->execute();
+            $stmt->bind_result($createdBy);
+
+            if (!$stmt->fetch()) {
+                $stmt->close();
+                break;
+            }
+            $stmt->close();
+
+            if ((int)$createdBy <= 0 || (int)$createdBy === (int)$currentUser) {
+                $receiver = $currentUser;
+                break;
+            }
+
+            $receiver = (int)$createdBy;
+            $currentUser = (int)$createdBy;
+        }
+    }
+
+    if ((int)$receiver <= 0 || (int)$receiver === (int)$sender) {
         echo "<script>alert('Could not resolve receiver');</script>";
         exit;
     }
-    $stmt->close();
 
     $conn->begin_transaction();
 
