@@ -286,7 +286,7 @@ if ($controlSwitch === false) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Modi</title>
+  <title>TS Bazar Panel</title>
 
   <!-- Google Font: Source Sans Pro -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
@@ -323,7 +323,7 @@ if ($controlSwitch === false) {
       <ul class="navbar-nav ml-auto align-items-center">
         <li class="nav-item d-none d-sm-inline-block">
           <span class="nav-link" style="font-weight:900;">
-            Wallet: <b style="color:var(--danger);"><?php echo $_SESSION['wallet_balance']; ?></b>
+            💸 Wallet: <b><?php echo $_SESSION['wallet_balance']; ?></b>
           </span>
         </li>
 
@@ -351,8 +351,8 @@ if ($controlSwitch === false) {
   <aside class="main-sidebar sidebar-dark-danger elevation-4">
     <!-- Brand Logo -->
     <a href="./home" class="brand-link">
-      <img src="/img/AdminLTELogo.jpg" alt="Modi Panel" class="brand-image img-circle elevation-3" style="opacity: .8">
-      <span class="brand-text font-weight-light">Modi </span>
+      <img src="/img/AdminLTELogo.jpg" alt="TS Bazar Panel" class="brand-image img-circle elevation-3" style="opacity: .8">
+      <span class="brand-text font-weight-light">TS BAZAR</span>
     </a>
 
     <!-- Sidebar -->

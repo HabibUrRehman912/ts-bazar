@@ -10,11 +10,11 @@
   <div class="container-fluid">
     <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between">
       <div class="mb-1 mb-sm-0">
-        <strong>Copyright &copy; 2024 <a href="webaap2.site">SPACE-X</a>.</strong>
+        <strong>Copyright &copy; 2024 <a href="webaap2.site">TS BAZAR CONTROL</a>.</strong>
         <span class="ml-1">All rights reserved.</span>
       </div>
       <div class="text-sm-right">
-        <b>Version</b> 1.0.0
+        <b>Version</b> 2.0.0 / Remix UI
       </div>
     </div>
   </div>
